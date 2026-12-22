@@ -1,4 +1,4 @@
-<h1>hey, i'm pragya 👋</h1>
+<h1>Hey, I'm Pragya Richa Pandey </h1>
 
 <table>
   <tr>
